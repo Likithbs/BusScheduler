@@ -1,0 +1,38 @@
+{
+  "name": "Scenario 5 - Worst case convergence",
+  "weights": {"individual": 1.0, "operator": 1.0, "overall": 1.0},
+  "config": {"battery_range_km": 240, "charge_minutes": 25, "max_extra_charges": 1},
+  "route": {
+    "speed_kmph": 60,
+    "nodes": [
+      {"id": "Bengaluru", "distance": 0, "chargers": 0, "endpoint": true},
+      {"id": "A", "distance": 100, "chargers": 1},
+      {"id": "B", "distance": 220, "chargers": 1},
+      {"id": "C", "distance": 320, "chargers": 1},
+      {"id": "D", "distance": 440, "chargers": 1},
+      {"id": "Kochi", "distance": 540, "chargers": 0, "endpoint": true}
+    ]
+  },
+  "buses": [
+    {"id": "bus-BK-01", "operator": "kpn", "direction": "forward", "departure": "19:00"},
+    {"id": "bus-BK-02", "operator": "freshbus", "direction": "forward", "departure": "19:08"},
+    {"id": "bus-BK-03", "operator": "flixbus", "direction": "forward", "departure": "19:16"},
+    {"id": "bus-BK-04", "operator": "kpn", "direction": "forward", "departure": "19:24"},
+    {"id": "bus-BK-05", "operator": "freshbus", "direction": "forward", "departure": "19:32"},
+    {"id": "bus-BK-06", "operator": "flixbus", "direction": "forward", "departure": "19:40"},
+    {"id": "bus-BK-07", "operator": "kpn", "direction": "forward", "departure": "19:48"},
+    {"id": "bus-BK-08", "operator": "freshbus", "direction": "forward", "departure": "19:56"},
+    {"id": "bus-BK-09", "operator": "flixbus", "direction": "forward", "departure": "20:04"},
+    {"id": "bus-BK-10", "operator": "kpn", "direction": "forward", "departure": "20:12"},
+    {"id": "bus-KB-01", "operator": "freshbus", "direction": "backward", "departure": "19:00"},
+    {"id": "bus-KB-02", "operator": "flixbus", "direction": "backward", "departure": "19:08"},
+    {"id": "bus-KB-03", "operator": "kpn", "direction": "backward", "departure": "19:16"},
+    {"id": "bus-KB-04", "operator": "freshbus", "direction": "backward", "departure": "19:24"},
+    {"id": "bus-KB-05", "operator": "flixbus", "direction": "backward", "departure": "19:32"},
+    {"id": "bus-KB-06", "operator": "kpn", "direction": "backward", "departure": "19:40"},
+    {"id": "bus-KB-07", "operator": "freshbus", "direction": "backward", "departure": "19:48"},
+    {"id": "bus-KB-08", "operator": "flixbus", "direction": "backward", "departure": "19:56"},
+    {"id": "bus-KB-09", "operator": "kpn", "direction": "backward", "departure": "20:04"},
+    {"id": "bus-KB-10", "operator": "freshbus", "direction": "backward", "departure": "20:12"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Scenario 3 - Asymmetric load",
+  "weights": {"individual": 1.0, "operator": 1.0, "overall": 1.0},
+  "config": {"battery_range_km": 240, "charge_minutes": 25, "max_extra_charges": 1},
+  "route": {
+    "speed_kmph": 60,
+    "nodes": [
+      {"id": "Bengaluru", "distance": 0, "chargers": 0, "endpoint": true},
+      {"id": "A", "distance": 100, "chargers": 1},
+      {"id": "B", "distance": 220, "chargers": 1},
+      {"id": "C", "distance": 320, "chargers": 1},
+      {"id": "D", "distance": 440, "chargers": 1},
+      {"id": "Kochi", "distance": 540, "chargers": 0, "endpoint": true}
+    ]
+  },
+  "buses": [
+    {"id": "bus-BK-01", "operator": "kpn", "direction": "forward", "departure": "19:00"},
+    {"id": "bus-BK-02", "operator": "freshbus", "direction": "forward", "departure": "19:15"},
+    {"id": "bus-BK-03", "operator": "flixbus", "direction": "forward", "departure": "19:30"},
+    {"id": "bus-BK-04", "operator": "kpn", "direction": "forward", "departure": "19:45"},
+    {"id": "bus-BK-05", "operator": "freshbus", "direction": "forward", "departure": "20:00"},
+    {"id": "bus-BK-06", "operator": "flixbus", "direction": "forward", "departure": "20:15"},
+    {"id": "bus-BK-07", "operator": "kpn", "direction": "forward", "departure": "20:30"},
+    {"id": "bus-BK-08", "operator": "freshbus", "direction": "forward", "departure": "20:45"},
+    {"id": "bus-BK-09", "operator": "flixbus", "direction": "forward", "departure": "21:00"},
+    {"id": "bus-BK-10", "operator": "kpn", "direction": "forward", "departure": "21:15"},
+    {"id": "bus-KB-01", "operator": "freshbus", "direction": "backward", "departure": "19:00"},
+    {"id": "bus-KB-02", "operator": "flixbus", "direction": "backward", "departure": "19:35"},
+    {"id": "bus-KB-03", "operator": "kpn", "direction": "backward", "departure": "20:10"},
+    {"id": "bus-KB-04", "operator": "freshbus", "direction": "backward", "departure": "20:45"}
+  ]
+}
